@@ -3,8 +3,8 @@
 Syncs checkout optimization tables from Redshift to Postgres staging database.
 
 ## Tables Synced
-- `events.aggregated_performance_metrics_daily` → `checkout_optimization_staging_raw.aggregated_performance_metrics_daily`
-- `events.lever_traffic_daily` → `checkout_optimization_staging_raw.lever_traffic_daily`
+- `events.aggregated_performance_metrics_daily` → `checkout_optimization_raw.aggregated_performance_metrics_daily`
+- `events.lever_traffic_daily` → `checkout_optimization_raw.lever_traffic_daily`
 
 ## Schedule
 Daily at 07:00 UTC (after dbt models refresh)
